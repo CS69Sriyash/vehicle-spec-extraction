@@ -1,0 +1,10 @@
+[
+  {
+    "component": "Brake Caliper Anchor Plate Bolts",
+    "spec_type": "Torque",
+    "value": "250",
+    "unit": "Nm",
+    "source_section": "206-03",
+    "source_page": 636
+  }
+]
